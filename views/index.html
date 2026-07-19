@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Instructor Booking</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <h2>EduBook</h2>
+    <div class="nav-links" id="navLinks">
+      <a href="/login" class="btn btn-outline">Login</a>
+      <a href="/register" class="btn btn-primary">Sign Up</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Learn from the Best Instructors</h1>
+    <p class="mb-4">Music, Fitness, Languages, and more.</p>
+    <div class="search-bar-wrapper">
+      <input type="text" id="searchInput" placeholder="Search categories..." class="search-input">
+      <button onclick="searchInstructors()" class="btn btn-primary">Search</button>
+    </div>
+  </section>
+
+  <div class="container">
+    <h2 class="mb-2">Popular Categories</h2>
+    <div class="grid grid-cols-3 mb-4">
+      <div class="card" class="text-center cursor-pointer" onclick="loadInstructors('Music')"><h3>Music</h3></div>
+      <div class="card" class="text-center cursor-pointer" onclick="loadInstructors('Fitness')"><h3>Fitness</h3></div>
+      <div class="card" class="text-center cursor-pointer" onclick="loadInstructors('Languages')"><h3>Languages</h3></div>
+      <div class="card" class="text-center cursor-pointer" onclick="loadInstructors('Coding')"><h3>Coding</h3></div>
+      <div class="card" class="text-center cursor-pointer" onclick="loadInstructors('Dance')"><h3>Dance</h3></div>
+      <div class="card" class="text-center cursor-pointer" onclick="loadInstructors('Yoga')"><h3>Yoga</h3></div>
+    </div>
+
+    <h2 class="mb-2">Featured Instructors</h2>
+    <div class="grid grid-cols-3 mb-4" id="instructorsList">
+      <!-- Instructors populated by JS -->
+    </div>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

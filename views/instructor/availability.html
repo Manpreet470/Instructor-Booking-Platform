@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Manage Availability</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <h2>EduBook - Instructor</h2>
+    <div class="nav-links">
+      <a href="/instructor/dashboard" class="btn btn-outline">Dashboard</a>
+      <a href="/instructor/profile" class="btn btn-outline">Edit Profile</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="card mb-4" class="max-w-500">
+      <h2 class="mb-2">Add Slot</h2>
+      <form id="slotForm">
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date" id="date" required>
+        </div>
+        <div class="flex">
+          <div class="form-group" class="flex-1">
+            <label>Start Time</label>
+            <input type="time" id="startTime" required>
+          </div>
+          <div class="form-group" class="flex-1">
+            <label>End Time</label>
+            <input type="time" id="endTime" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Class Type (Service)</label>
+          <select id="service" required>
+            <option value="General Session">General Session</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Mode</label>
+          <select id="mode" required>
+            <option value="Online">Online</option>
+            <option value="Offline">Offline</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Add Slot</button>
+      </form>
+    </div>
+
+    <h2 class="mb-2">Your Slots</h2>
+    <div class="grid grid-cols-3" id="slotsList"></div>
+  </div>
+
+  <script src="/js/instructor/availability.js"></script>
+</body>
+</html>
